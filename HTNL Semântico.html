@@ -1,0 +1,72 @@
+🧠 O que é HTML Semântico?
+É o uso de tags que têm significado claro sobre o conteúdo que elas envolvem. Em vez de usar <div> ou <span> para tudo, você usa elementos como <header>, <main>, <article>, etc., que explicam a função daquele trecho da página.
+
+🧱 Principais Tags Semânticas
+
+Tag	Significado
+
+<header>	Cabeçalho da página ou de uma seção
+<nav>	Área de navegação (menus, links principais)
+<main>	Conteúdo principal da página
+<section>	Seção de conteúdo relacionado
+<article>	Conteúdo independente (post, notícia, comentário)
+<aside>	Conteúdo lateral ou complementar (sidebar)
+<footer>	Rodapé da página ou seção
+<figure> / <figcaption>	Imagem com legenda
+<mark>	Destaque visual em texto
+<time>	Representa datas ou horários
+<address>	Informações de contato
+
+💡 Exemplo Prático
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Blog Semântico</title>
+</head>
+<body>
+
+  <header>
+    <h1>Meu Blog</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <h2>Título do Post</h2>
+      <p>Publicado em <time datetime="2025-04-22">22 de abril de 2025</time></p>
+      <p>Esse é o conteúdo do post. <mark>Texto em destaque</mark>.</p>
+    </article>
+
+    <aside>
+      <h3>Artigos Relacionados</h3>
+      <ul>
+        <li><a href="#">Como escrever HTML semântico</a></li>
+        <li><a href="#">Dicas de acessibilidade</a></li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 - Meu Blog. <address>contato@meublog.com</address></p>
+  </footer>
+
+</body>
+</html>
+
+✅ Benefícios do HTML semântico:
+Melhor acessibilidade (leitores de tela entendem a estrutura)
+
+Melhor SEO
+
+Facilita a manutenção e leitura do código
+
+Ajuda frameworks e ferramentas a entenderem melhor a estrutura da página
+

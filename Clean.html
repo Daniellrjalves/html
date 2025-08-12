@@ -1,0 +1,97 @@
+Boa! “Clean Code” (código limpo) é um conjunto de boas práticas que tornam o código mais legível, 
+manutenível e fácil de entender – tanto por você no futuro quanto por outras pessoas. 
+A ideia foi popularizada pelo livro Clean Code, do Robert C. Martin (Uncle Bob).
+
+🧼 Princípios básicos de Clean Code 
+1. Nomes claros e descritivos
+Evite siglas ou nomes genéricos como x, temp, data. Prefira nomes que explicam o que aquilo representa.
+
+js
+
+// Ruim
+let d;
+
+// Bom
+let birthDate;
+
+
+
+2. Funções pequenas e com uma única responsabilidade
+Funções devem fazer uma coisa só – e bem.
+
+js
+
+// Ruim
+function processUser(user) {
+  validate(user);
+  save(user);
+  sendEmail(user);
+}
+
+// Bom
+function validateUser(user) { ... }
+function saveUser(user) { ... }
+function sendWelcomeEmail(user) { ... }
+
+3. Evite comentários desnecessários
+O ideal é que o código se explique por si só. Comente apenas o que não é óbvio ou o que precisa de contexto.
+
+js
+
+// Ruim
+// Adiciona 1 ao contador
+contador++;
+
+// Bom (sem necessidade do comentário)
+contador++;
+
+4. Use constantes em vez de números mágicos
+Evite números soltos no meio do código.
+
+js
+
+// Ruim
+if (salario > 3500) { ... }
+
+// Bom
+const SALARIO_MINIMO = 3500;
+if (salario > SALARIO_MINIMO) { ... }
+
+5. Evite código duplicado
+DRY: Don’t Repeat Yourself. Reuse funções, extraia lógica repetida.
+
+js
+
+// Ruim
+cadastrarUsuario();
+enviarEmailBoasVindas();
+
+// Bom
+function criarNovoUsuario() {
+  cadastrarUsuario();
+  enviarEmailBoasVindas();
+}
+
+6. Trate erros com clareza
+Lide com erros e exceções de forma informativa e controlada.
+
+js
+
+try {
+  processarPagamento();
+} catch (erro) {
+  console.error("Erro ao processar pagamento:", erro.message);
+}
+
+7. Formate e organize o código
+Indentação, espaçamento e organização fazem muita diferença. Use linters/formatadores como Prettier ou ESLint.
+
+⚙️ Dica de ferramentas para manter Clean Code:
+ESLint (JS/TS)
+
+Prettier (formatação automática)
+
+EditorConfig
+
+SonarLint (valida código em tempo real)
+

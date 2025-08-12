@@ -1,0 +1,79 @@
+<!--Button-->
+
+🧩 Elementos principais do <button>
+
+    📌 Estrutura básica:
+    <button>Texto do botão</button>
+
+    🏷️ Atributos Comuns do <button>
+    
+    Atributo	Descrição 
+
+    type	Define o tipo do botão: submit, reset, ou button (padrão é submit)
+
+    disabled	Desativa o botão (não pode ser clicado)
+
+    name	Nome do botão (usado ao enviar o formulário)
+
+    value	Valor enviado com o nome ao enviar o formulário
+
+    autofocus	Recebe foco automaticamente ao carregar a página
+
+    form	Associa o botão a um <form> específico pelo id
+
+    formaction	URL que será usada no envio do formulário (só funciona com type="submit")
+
+    formenctype	Tipo de codificação (ex: multipart/form-data)
+
+    formmethod	Método de envio (get ou post)
+
+    formtarget	Alvo da resposta (ex: _blank)
+    
+    formnovalidate	Ignora validação do formulário ao enviar
+
+    💡 Tipos de botão (type)
+
+
+    type="submit" (padrão)
+    
+    Envia o formulário.
+    
+    type="reset"
+    
+    Reseta todos os campos do formulário para os valores iniciais.
+    
+    type="button"
+    
+    Botão genérico, ideal para usar com JavaScript.
+    
+    🧪 Exemplos práticos com comentários
+    ✅ Botão padrão para envio de formulário:
+
+    <form>
+      <input type="text" name="nome" required />
+      <button type="submit">Enviar</button> <!-- Envia o formulário -->
+    </form>
+
+    ❌ Botão desabilitado:
+    
+    <button disabled>Desativado</button> <!-- Não pode ser clicado -->
+
+    🧠 Botão com JavaScript (type="button"):
+   
+    <button type="button" onclick="alert('Oi!')">Clique aqui</button>
+    <!-- Executa uma ação JS -->
+    🔁 Botão que reseta o formulário:
+   
+    <form>
+      <input type="text" name="email" />
+      <button type="reset">Limpar</button>
+    </form>
+
+    🎯 Botão fora do formulário (usando form):
+  
+    <form id="meuForm">
+      <input type="text" name="cpf" />
+    </form>
+    
+    <button type="submit" form="meuForm">Enviar CPF</button>
+    <!-- Botão fora do <form>, mas ainda envia ele -->
